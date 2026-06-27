@@ -1,13 +1,104 @@
 html {
-    font-family: Arial, sans-serif;
+    font-family: system-ui;
+    --trash: rgba(251, 191, 36, 0.45);
+    --common: rgba(156, 163, 175, 0.35);
+    --uncommon: rgba(16, 185, 129, 0.4);
+    --rare: rgba(59, 130, 246, 0.4);
+    --epic: rgba(168, 85, 247, 0.4);
+    --anomaly: rgba(249, 115, 22, 0.45);
+    --mythic: rgba(236, 72, 153, 0.4);
 }
 
 .item {
-    border: 1px solid #000000;
-    margin: 10px;
-    padding: 10px;
+    border-radius: 20px;
+    margin: 5px;
+    padding: 5px;
+    position: relative;
 }
 
 h1, h2 {
     font-weight: normal;
+}
+
+/* blah blah code reuse i know im just too lazy to fix it */
+
+.mythic {
+    border: 3px solid var(--mythic);
+}
+
+.anomaly {
+    border: 3px solid var(--anomaly);
+}
+
+.epic {
+    border: 3px solid var(--epic);
+}
+
+.rare {
+    border: 3px solid var(--rare);
+}
+
+.uncommon {
+    border: 3px solid var(--uncommon);
+}
+
+.common {
+    border: 3px solid var(--common);
+}
+
+.mythic_p {
+    border: 2px solid oklch(82.3% .12 346.018); 
+    background-color: var(--mythic);
+    color: oklch(70.4% .191 22.216);
+}
+
+.anomaly_p {
+    border: 2px solid oklch(87.9% .169 91.605);
+    background-color: var(--anomaly);
+    color: oklch(55.5% .163 48.998);
+}
+
+.epic_p {
+    border: 2px solid oklch(82.7% .119 306.383);
+    color: oklch(49.6% .265 301.924);
+    background-color: var(--epic);
+}
+
+.rare_p {
+    border: 2px solid oklch(80.9% .105 251.813);
+    background-color: var(--rare);
+    color: oklch(48.8% .243 264.376);
+}
+
+.uncommon_p {
+    border: 2px solid oklch(87.1% .15 154.449);
+    background-color: var(--uncommon);
+    color: oklch(52.7% .154 150.069);
+}
+
+.common_p {
+    border: 2px solid oklch(87.2% .01 258.338); 
+    background-color: var(--common);
+    color: oklch(44.6% .03 256.802);
+}
+
+.badge {
+    width: min-content;
+    border-radius: 15px;
+    float: right;
+    position: absolute;
+    top: 15px;
+    right: 10px;
+}
+
+.score {
+    width: min-content;
+    border: 2px solid oklch(92.4% .12 95.746);
+    background-color: oklch(98.7% .022 95.277);
+    color: oklch(55.5% .163 48.998);
+    border-radius: 15px;
+    float: right;
+    position: absolute;
+    top: 45px;
+    right: 10px;
 }
