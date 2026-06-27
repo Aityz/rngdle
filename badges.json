@@ -1,0 +1,1430 @@
+[
+  {
+    "label": "Exact Nice",
+    "description": "Exactly \"69\".",
+    "emoji": "😏",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Jackpot",
+    "description": "Exactly \"777\".",
+    "emoji": "💰",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Jackpot Six",
+    "description": "Contains six 7s in a row.",
+    "emoji": "🏦",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Botanist",
+    "description": "Exactly \"420\".",
+    "emoji": "🌿",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Devil",
+    "description": "Exactly \"666\".",
+    "emoji": "😈",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Leet",
+    "description": "Exactly \"1337\".",
+    "emoji": "💻",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Hell",
+    "description": "Exactly \"7734\".",
+    "emoji": "👹",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact 80085",
+    "description": "Exactly \"80085\".",
+    "emoji": "💎",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Meaning",
+    "description": "Exactly \"42\".",
+    "emoji": "🌌",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Emergency",
+    "description": "Exactly \"911\".",
+    "emoji": "🚑",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Very Very Nice",
+    "description": "Exactly \"696969\".",
+    "emoji": "😏",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Hotbox",
+    "description": "Exactly \"420420\".",
+    "emoji": "🌿",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Mayday",
+    "description": "Exactly \"911911\".",
+    "emoji": "🚑",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Universal Answer",
+    "description": "Exactly \"424242\".",
+    "emoji": "🌌",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Orwellian",
+    "description": "Exactly \"1984\".",
+    "emoji": "👁️",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Zero",
+    "description": "The number zero.",
+    "emoji": "0️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "One",
+    "description": "The number one.",
+    "emoji": "1️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Two",
+    "description": "The number two.",
+    "emoji": "2️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Three",
+    "description": "The number three.",
+    "emoji": "3️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Four",
+    "description": "The number four.",
+    "emoji": "4️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Five",
+    "description": "The number five.",
+    "emoji": "5️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Six",
+    "description": "The number six.",
+    "emoji": "6️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Seven",
+    "description": "The number seven.",
+    "emoji": "7️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Eight",
+    "description": "The number eight.",
+    "emoji": "8️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Nine",
+    "description": "The number nine.",
+    "emoji": "9️⃣",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Tree Fiddy",
+    "description": "Exactly \"350\".",
+    "emoji": "🦕",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Six-Seven",
+    "description": "Exactly \"67\".",
+    "emoji": "🫠",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Eighty-Six",
+    "description": "Exactly \"86\".",
+    "emoji": "🍽️",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Orientation",
+    "description": "Exactly \"101\".",
+    "emoji": "🧭",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Calendar",
+    "description": "Exactly \"365\".",
+    "emoji": "📅",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Brainrot",
+    "description": "Exactly \"676767\".",
+    "emoji": "🫠",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Groundhog Day",
+    "description": "Exactly \"365365\".",
+    "emoji": "📅",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "One Million",
+    "description": "The number one million.",
+    "emoji": "🐐",
+    "score": 1e8,
+    "probability": "1.00e-4%"
+  },
+  {
+    "label": "Exact Boob",
+    "description": "Exactly \"8008\" or \"58008\".",
+    "emoji": "🍈",
+    "score": 5e7,
+    "probability": "0.0002%"
+  },
+  {
+    "label": "13th Power",
+    "description": "A perfect thirteenth power (n¹³).",
+    "emoji": "💀",
+    "score": 333333677,
+    "probability": "0.0003%"
+  },
+  {
+    "label": "17th Power",
+    "description": "A perfect seventeenth power (n¹⁷).",
+    "emoji": "🧙",
+    "score": 333333677,
+    "probability": "0.0003%"
+  },
+  {
+    "label": "19th Power",
+    "description": "A perfect nineteenth power (n¹⁹).",
+    "emoji": "🌑",
+    "score": 333333677,
+    "probability": "0.0003%"
+  },
+  {
+    "label": "10th Power",
+    "description": "A perfect tenth power (n¹⁰).",
+    "emoji": "🔟",
+    "score": 25000000,
+    "probability": "0.0004%"
+  },
+  {
+    "label": "11th Power",
+    "description": "A perfect eleventh power (n¹¹).",
+    "emoji": "🕚",
+    "score": 25000000,
+    "probability": "0.0004%"
+  },
+  {
+    "label": "Pi",
+    "description": "Exactly π (314, 3141, 31415, or 314159).",
+    "emoji": "🥧",
+    "score": 25000000,
+    "probability": "0.0004%"
+  },
+  {
+    "label": "Euler's Number",
+    "description": "The number e (271, 2718, 27182, or 271828).",
+    "emoji": "📈",
+    "score": 25000000,
+    "probability": "0.0004%"
+  },
+  {
+    "label": "4 Consecutive Numbers",
+    "description": "The entire number splits into four consecutive integers in order.",
+    "emoji": "⛓️",
+    "score": 25000000,
+    "probability": "0.0004%"
+  },
+  {
+    "label": "9th Power",
+    "description": "A perfect ninth power (n⁹).",
+    "emoji": "☁️",
+    "score": 2e7,
+    "probability": "0.0005%"
+  },
+  {
+    "label": "8th Power",
+    "description": "A perfect eighth power (n⁸).",
+    "emoji": "🎱",
+    "score": 16666683,
+    "probability": "0.0006%"
+  },
+  {
+    "label": "7th Power",
+    "description": "A perfect seventh power (n⁷).",
+    "emoji": "🌈",
+    "score": 12500000,
+    "probability": "0.0008%"
+  },
+  {
+    "label": "Factorial",
+    "description": "A factorial number (n!).",
+    "emoji": "❗",
+    "score": 625362,
+    "probability": "0.0009%"
+  },
+  {
+    "label": "Hello",
+    "description": "Contains \"07734\" (spells HELLO upside-down).",
+    "emoji": "👋",
+    "score": 625362,
+    "probability": "0.0009%"
+  },
+  {
+    "label": "Sequence (6)",
+    "description": "Contains a sequence of 6 consecutive digits.",
+    "emoji": "🔢",
+    "score": 625362,
+    "probability": "0.0009%"
+  },
+  {
+    "label": "Contiguous Sixes",
+    "description": "Six identical consecutive digits.",
+    "emoji": "➖➖➖➖",
+    "score": 1e7,
+    "probability": "0.0010%"
+  },
+  {
+    "label": "Deep Void (5)",
+    "description": "Contains \"00000\".",
+    "emoji": "⚫",
+    "score": 1e7,
+    "probability": "0.0010%"
+  },
+  {
+    "label": "Single Digit",
+    "description": "Has exactly one digit.",
+    "emoji": "☝️",
+    "score": 1e7,
+    "probability": "0.0010%"
+  },
+  {
+    "label": "Quint Nine",
+    "description": "Ends in 99999.",
+    "emoji": "🥳",
+    "score": 1e7,
+    "probability": "0.0010%"
+  },
+  {
+    "label": "6th Power",
+    "description": "A perfect sixth power (n⁶).",
+    "emoji": "🎲",
+    "score": 9090918,
+    "probability": "0.0011%"
+  },
+  {
+    "label": "Power of Three",
+    "description": "A power of 3 (3ⁿ).",
+    "emoji": "🔺",
+    "score": 7692315,
+    "probability": "0.0013%"
+  },
+  {
+    "label": "5th Power",
+    "description": "A perfect fifth power (n⁵).",
+    "emoji": "🖐️",
+    "score": 6250006,
+    "probability": "0.0016%"
+  },
+  {
+    "label": "Jackpot Five",
+    "description": "Contains five 7s in a row.",
+    "emoji": "💰💰💰",
+    "score": 5263163,
+    "probability": "0.0019%"
+  },
+  {
+    "label": "Power of Two",
+    "description": "A power of 2 (2ⁿ).",
+    "emoji": "💾",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "Royal Flush",
+    "description": "Contains 56789 — the highest possible straight.",
+    "emoji": "👑",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "58008",
+    "description": "Contains \"58008\" (spells BOOBS upside-down).",
+    "emoji": "🔠",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "80085",
+    "description": "Contains \"80085\" (spells BOOBS).",
+    "emoji": "🅱️",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "Pi Slice (5)",
+    "description": "Contains \"31415\".",
+    "emoji": "🥧",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "E Slice (5)",
+    "description": "Contains \"27182\".",
+    "emoji": "📈",
+    "score": 5000005,
+    "probability": "0.0020%"
+  },
+  {
+    "label": "Cascade",
+    "description": "Every digit increases by exactly 1 from the previous.",
+    "emoji": "🌊",
+    "score": 3333337,
+    "probability": "0.0030%"
+  },
+  {
+    "label": "Fibonacci Number",
+    "description": "Part of the golden ratio sequence found in nature.",
+    "emoji": "🐚",
+    "score": 3333337,
+    "probability": "0.0030%"
+  },
+  {
+    "label": "4th Power",
+    "description": "A perfect fourth power (n⁴).",
+    "emoji": "📦",
+    "score": 3125003,
+    "probability": "0.0032%"
+  },
+  {
+    "label": "Waterfall",
+    "description": "Every digit decreases by exactly 1 from the previous.",
+    "emoji": "🚿",
+    "score": 2857146,
+    "probability": "0.0035%"
+  },
+  {
+    "label": "4 Consecutive Numbers (Contains)",
+    "description": "Contains four adjacent consecutive integers.",
+    "emoji": "🔗",
+    "score": 2631582,
+    "probability": "0.0038%"
+  },
+  {
+    "label": "4 Consecutive Numbers (Scrambled)",
+    "description": "The entire number splits into four consecutive integers, but not in order.",
+    "emoji": "🔀",
+    "score": 2272730,
+    "probability": "0.0044%"
+  },
+  {
+    "label": "Homogeneous",
+    "description": "All digits are the same.",
+    "emoji": "🥛",
+    "score": 2222224,
+    "probability": "0.0045%"
+  },
+  {
+    "label": "Binary Soul",
+    "description": "Only 0s and 1s.",
+    "emoji": "🤖",
+    "score": 1538463,
+    "probability": "0.0065%"
+  },
+  {
+    "label": "Straight Flush",
+    "description": "Contains 5 consecutive same-parity digits (02468, 13579, or their reverse).",
+    "emoji": "🃏",
+    "score": 1449277,
+    "probability": "0.0069%"
+  },
+  {
+    "label": "Two Digits",
+    "description": "Has exactly two digits.",
+    "emoji": "✌️",
+    "score": 1111112,
+    "probability": "0.0090%"
+  },
+  {
+    "label": "Spy Number",
+    "description": "The sum of its digits equals the product of its digits.",
+    "emoji": "🕵️",
+    "score": 1030929,
+    "probability": "0.0097%"
+  },
+  {
+    "label": "Quad Nine",
+    "description": "Ends in 9999.",
+    "emoji": "🎊",
+    "score": 1000001,
+    "probability": "0.0100%"
+  },
+  {
+    "label": "Semi-Epoch",
+    "description": "Ends in \"5000\".",
+    "emoji": "🗿",
+    "score": 1000001,
+    "probability": "0.0100%"
+  },
+  {
+    "label": "3rd Power",
+    "description": "A perfect cube (n³).",
+    "emoji": "🧊",
+    "score": 990100,
+    "probability": "0.01%"
+  },
+  {
+    "label": "Even Spacing",
+    "description": "All digits are evenly spaced in an arithmetic sequence.",
+    "emoji": "📏",
+    "score": 862070,
+    "probability": "0.01%"
+  },
+  {
+    "label": "3 Consecutive Numbers",
+    "description": "The entire number splits into three consecutive integers in order.",
+    "emoji": "⛓️",
+    "score": 555556,
+    "probability": "0.02%"
+  },
+  {
+    "label": "Contiguous Fives",
+    "description": "Five identical consecutive digits.",
+    "emoji": "➖➖➖",
+    "score": 552487,
+    "probability": "0.02%"
+  },
+  {
+    "label": "Deep Void (4)",
+    "description": "Contains \"0000\".",
+    "emoji": "🌌",
+    "score": 552487,
+    "probability": "0.02%"
+  },
+  {
+    "label": "Strobogrammatic",
+    "description": "Looks the same when rotated 180 degrees.",
+    "emoji": "🙃",
+    "score": 502513,
+    "probability": "0.02%"
+  },
+  {
+    "label": "Straight",
+    "description": "Contains a sequence of 5 consecutive digits (ascending or descending).",
+    "emoji": "📏",
+    "score": 454546,
+    "probability": "0.02%"
+  },
+  {
+    "label": "Jackpot Four",
+    "description": "Contains four 7s in a row.",
+    "emoji": "💰💰",
+    "score": 357143,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Very Nice",
+    "description": "Contains \"6969\".",
+    "emoji": "🥵",
+    "score": 334448,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Deeper Meaning",
+    "description": "Contains \"4242\".",
+    "emoji": "🌌",
+    "score": 334448,
+    "probability": "0.03%"
+  },
+  {
+    "label": "6767",
+    "description": "Contains \"6767\".",
+    "emoji": "🫠",
+    "score": 334448,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Leet",
+    "description": "Contains \"1337\".",
+    "emoji": "💻",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Hell",
+    "description": "Contains \"7734\" (spells HELL upside-down).",
+    "emoji": "🔥",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "8008",
+    "description": "Contains \"8008\" (spells BOOB upside-down).",
+    "emoji": "🔢",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Big Brother",
+    "description": "Contains \"1984\".",
+    "emoji": "👁️",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "Pi Slice (4)",
+    "description": "Contains \"3141\".",
+    "emoji": "🥧",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "E Slice (4)",
+    "description": "Contains \"2718\".",
+    "emoji": "📈",
+    "score": 333334,
+    "probability": "0.03%"
+  },
+  {
+    "label": "3 Consecutive Numbers (Scrambled)",
+    "description": "The entire number splits into three consecutive integers, but not in order.",
+    "emoji": "🔀",
+    "score": 277778,
+    "probability": "0.04%"
+  },
+  {
+    "label": "Zipper",
+    "description": "Two digits alternating perfectly.",
+    "emoji": "🤐",
+    "score": 246914,
+    "probability": "0.04%"
+  },
+  {
+    "label": "Ascension",
+    "description": "Every digit is strictly larger than the previous.",
+    "emoji": "📈",
+    "score": 219298,
+    "probability": "0.05%"
+  },
+  {
+    "label": "3 Consecutive Numbers (Contains)",
+    "description": "Contains three adjacent consecutive integers.",
+    "emoji": "🔗",
+    "score": 157978,
+    "probability": "0.06%"
+  },
+  {
+    "label": "Contiguous Three Pair",
+    "description": "Contains three adjacent contiguous pairs.",
+    "emoji": "👨‍👩‍👧‍👦👯",
+    "score": 154321,
+    "probability": "0.06%"
+  },
+  {
+    "label": "Framed Pair",
+    "description": "A 4-digit number where the middle two digits match each other but differ from both end digits.",
+    "emoji": "🖼️",
+    "score": 137174,
+    "probability": "0.07%"
+  },
+  {
+    "label": "Framed Triple",
+    "description": "A triple in the middle, bookended by different digits.",
+    "emoji": "🖼️🖼️",
+    "score": 137174,
+    "probability": "0.07%"
+  },
+  {
+    "label": "Decay",
+    "description": "Every digit is strictly smaller than the previous.",
+    "emoji": "📉",
+    "score": 119474,
+    "probability": "0.08%"
+  },
+  {
+    "label": "Three Digits",
+    "description": "Has exactly three digits.",
+    "emoji": "🤟",
+    "score": 111111,
+    "probability": "0.09%"
+  },
+  {
+    "label": "Echo",
+    "description": "The first half repeats as the second half.",
+    "emoji": "📣",
+    "score": 100100,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Millennium",
+    "description": "Ends in triple zeros.",
+    "emoji": "🗓️",
+    "score": 1e5,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Pronic Number",
+    "description": "The product of two consecutive integers (n * n+1).",
+    "emoji": "🧮",
+    "score": 1e5,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Triple Nine",
+    "description": "Ends in 999.",
+    "emoji": "🎉",
+    "score": 1e5,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Semi-Millennium",
+    "description": "Ends in \"500\".",
+    "emoji": "📜",
+    "score": 1e5,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Colossal",
+    "description": "A number greater than 999,000.",
+    "emoji": "🪨",
+    "score": 1e5,
+    "probability": "0.10%"
+  },
+  {
+    "label": "2nd Power",
+    "description": "A perfect square (n²).",
+    "emoji": "🟦",
+    "score": 99900,
+    "probability": "0.10%"
+  },
+  {
+    "label": "Even Spacing (Absolute)",
+    "description": "All digits have the same absolute spacing (e.g., ±2 each time).",
+    "emoji": "📐",
+    "score": 90992,
+    "probability": "0.11%"
+  },
+  {
+    "label": "Firefly",
+    "description": "One unique digit among identical others.",
+    "emoji": "🪲",
+    "score": 82237,
+    "probability": "0.12%"
+  },
+  {
+    "label": "2 Consecutive Numbers",
+    "description": "The entire number splits into two consecutive integers.",
+    "emoji": "🔗",
+    "score": 50505,
+    "probability": "0.20%"
+  },
+  {
+    "label": "Palindrome",
+    "description": "Reads the same forwards and backwards.",
+    "emoji": "🪞",
+    "score": 50025,
+    "probability": "0.20%"
+  },
+  {
+    "label": "Contiguous Quads",
+    "description": "Four identical consecutive digits.",
+    "emoji": "➖➖",
+    "score": 37023,
+    "probability": "0.27%"
+  },
+  {
+    "label": "Deep Void (3)",
+    "description": "Contains \"000\".",
+    "emoji": "🌑",
+    "score": 37023,
+    "probability": "0.27%"
+  },
+  {
+    "label": "Turtle",
+    "description": "All consecutive digits differ by at most 1.",
+    "emoji": "🐢",
+    "score": 36049,
+    "probability": "0.28%"
+  },
+  {
+    "label": "Secret Agent",
+    "description": "Contains \"007\".",
+    "emoji": "🕶️",
+    "score": 34614,
+    "probability": "0.29%"
+  },
+  {
+    "label": "Heavy",
+    "description": "The sum of its digits exceeds 45.",
+    "emoji": "🧱",
+    "score": 33300,
+    "probability": "0.30%"
+  },
+  {
+    "label": "Contiguous Full House",
+    "description": "Contains a contiguous set of three adjacent to a contiguous set of two.",
+    "emoji": "🏰",
+    "score": 30111,
+    "probability": "0.33%"
+  },
+  {
+    "label": "Jackpot",
+    "description": "Contains \"777\".",
+    "emoji": "💰",
+    "score": 27027,
+    "probability": "0.37%"
+  },
+  {
+    "label": "Devil",
+    "description": "Contains \"666\".",
+    "emoji": "😈",
+    "score": 27027,
+    "probability": "0.37%"
+  },
+  {
+    "label": "Sequence (4)",
+    "description": "Contains a sequence of 4 consecutive digits.",
+    "emoji": "🔢",
+    "score": 25907,
+    "probability": "0.39%"
+  },
+  {
+    "label": "Error 404",
+    "description": "Contains \"404\".",
+    "emoji": "🚫",
+    "score": 25132,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Orientation",
+    "description": "Contains \"101\" (intro course number).",
+    "emoji": "🧭",
+    "score": 25132,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Botanist",
+    "description": "Contains \"420\".",
+    "emoji": "🌿",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Emergency",
+    "description": "Contains \"911\".",
+    "emoji": "🚑",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Pi Slice (3)",
+    "description": "Contains \"314\".",
+    "emoji": "🥧",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "E Slice (3)",
+    "description": "Contains \"271\".",
+    "emoji": "📈",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Tree Fiddy",
+    "description": "Contains \"350\" (the Loch Ness Monster's request).",
+    "emoji": "🦕",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Calendar",
+    "description": "Contains \"365\" (days in a year).",
+    "emoji": "📅",
+    "score": 25006,
+    "probability": "0.40%"
+  },
+  {
+    "label": "Divisible by Three",
+    "description": "Every digit is divisible by 3.",
+    "emoji": "🔺",
+    "score": 24414,
+    "probability": "0.41%"
+  },
+  {
+    "label": "Scramble",
+    "description": "All digits form a consecutive sequence when sorted.",
+    "emoji": "🔀",
+    "score": 22722,
+    "probability": "0.44%"
+  },
+  {
+    "label": "Duality",
+    "description": "Uses exactly two different digits.",
+    "emoji": "☯️",
+    "score": 21654,
+    "probability": "0.46%"
+  },
+  {
+    "label": "Framed Double",
+    "description": "Two pairs in the middle, bookended by different digits.",
+    "emoji": "🖼️🖼️🖼️",
+    "score": 15242,
+    "probability": "0.66%"
+  },
+  {
+    "label": "Paired Bookends",
+    "description": "Starts with a pair and ends with a different pair.",
+    "emoji": "👐",
+    "score": 11122,
+    "probability": "0.90%"
+  },
+  {
+    "label": "Four Digits",
+    "description": "Has exactly four digits.",
+    "emoji": "🍀",
+    "score": 11111,
+    "probability": "0.90%"
+  },
+  {
+    "label": "Three Pair",
+    "description": "Contains three distinct pairs of matching digits.",
+    "emoji": "👯‍♀️👯",
+    "score": 10288,
+    "probability": "0.97%"
+  },
+  {
+    "label": "Bookends",
+    "description": "The first two digits match the last two.",
+    "emoji": "📚",
+    "score": 10010,
+    "probability": "1.00%"
+  },
+  {
+    "label": "Mirror Bookends",
+    "description": "First two digits are reversed as the last two.",
+    "emoji": "📖",
+    "score": 10010,
+    "probability": "1.00%"
+  },
+  {
+    "label": "Century",
+    "description": "Ends in double zeros.",
+    "emoji": "💯",
+    "score": 1e4,
+    "probability": "1.00%"
+  },
+  {
+    "label": "Double Nine",
+    "description": "Ends in 99.",
+    "emoji": "🎈",
+    "score": 1e4,
+    "probability": "1.00%"
+  },
+  {
+    "label": "Semi-Century",
+    "description": "Ends in \"50\".",
+    "emoji": "🗓️",
+    "score": 1e4,
+    "probability": "1.00%"
+  },
+  {
+    "label": "Four of a Kind",
+    "description": "Contains four identical digits.",
+    "emoji": "🍀",
+    "score": 8436,
+    "probability": "1.2%"
+  },
+  {
+    "label": "Low Ball",
+    "description": "Contains only digits from 0 to 4.",
+    "emoji": "📉",
+    "score": 6400,
+    "probability": "1.6%"
+  },
+  {
+    "label": "Contiguous Two Pair",
+    "description": "Contains two adjacent contiguous pairs.",
+    "emoji": "👨‍👩‍👧‍👦",
+    "score": 6142,
+    "probability": "1.6%"
+  },
+  {
+    "label": "Mountain",
+    "description": "Digits ascend to a peak and then descend.",
+    "emoji": "🏔️",
+    "score": 5885,
+    "probability": "1.7%"
+  },
+  {
+    "label": "Double Hop",
+    "description": "A digit appears at every other position (3 times).",
+    "emoji": "🦘🦘",
+    "score": 5321,
+    "probability": "1.9%"
+  },
+  {
+    "label": "High Roller",
+    "description": "Contains only digits from 5 to 9.",
+    "emoji": "🤑",
+    "score": 5120,
+    "probability": "2.0%"
+  },
+  {
+    "label": "Valley",
+    "description": "Digits descend to a trough and then ascend.",
+    "emoji": "🏜️",
+    "score": 4199,
+    "probability": "2.4%"
+  },
+  {
+    "label": "Mini Echo",
+    "description": "Contains an adjacent 2-digit repeat.",
+    "emoji": "🔂",
+    "score": 3704,
+    "probability": "2.7%"
+  },
+  {
+    "label": "Alternator",
+    "description": "Digits strictly alternate between even and odd.",
+    "emoji": "⚡",
+    "score": 2845,
+    "probability": "3.5%"
+  },
+  {
+    "label": "Flush",
+    "description": "All digits are either all even or all odd.",
+    "emoji": "🎨",
+    "score": 2845,
+    "probability": "3.5%"
+  },
+  {
+    "label": "Contiguous Trips",
+    "description": "Three identical consecutive digits.",
+    "emoji": "➖",
+    "score": 2784,
+    "probability": "3.6%"
+  },
+  {
+    "label": "Deep Void",
+    "description": "Contains \"00\".",
+    "emoji": "🕳️",
+    "score": 2784,
+    "probability": "3.6%"
+  },
+  {
+    "label": "Feather",
+    "description": "The sum of its digits is less than 15.",
+    "emoji": "🪶",
+    "score": 2667,
+    "probability": "3.8%"
+  },
+  {
+    "label": "Blackjack",
+    "description": "Digits sum exactly to 21.",
+    "emoji": "♠️",
+    "score": 2521,
+    "probability": "4.0%"
+  },
+  {
+    "label": "Full House",
+    "description": "Contains a set of three and a set of two.",
+    "emoji": "🏠",
+    "score": 2397,
+    "probability": "4.2%"
+  },
+  {
+    "label": "Snake Eyes",
+    "description": "Contains a single pair of ones and no other pairs.",
+    "emoji": "🎲",
+    "score": 2121,
+    "probability": "4.7%"
+  },
+  {
+    "label": "Nice",
+    "description": "Contains the number 69.",
+    "emoji": "😏",
+    "score": 2024,
+    "probability": "4.9%"
+  },
+  {
+    "label": "Meaning of Life",
+    "description": "Contains \"42\".",
+    "emoji": "🌌",
+    "score": 2024,
+    "probability": "4.9%"
+  },
+  {
+    "label": "Six-Seven",
+    "description": "Contains \"67\".",
+    "emoji": "🫠",
+    "score": 2024,
+    "probability": "4.9%"
+  },
+  {
+    "label": "Eighty-Six",
+    "description": "Contains \"86\" (restaurant slang for \"out of\").",
+    "emoji": "🍽️",
+    "score": 2024,
+    "probability": "4.9%"
+  },
+  {
+    "label": "Balanced",
+    "description": "Sum of first half of digits equals sum of second half.",
+    "emoji": "⚖️",
+    "score": 1959,
+    "probability": "5.1%"
+  },
+  {
+    "label": "Rhyme",
+    "description": "Contains the same 2+ digit substring twice.",
+    "emoji": "🎶",
+    "score": 1872,
+    "probability": "5.3%"
+  },
+  {
+    "label": "Sequence (3)",
+    "description": "Contains a sequence of 3 consecutive digits.",
+    "emoji": "🔢",
+    "score": 1716,
+    "probability": "5.8%"
+  },
+  {
+    "label": "2 Consecutive Numbers (Contains)",
+    "description": "Contains two adjacent substrings that are consecutive integers.",
+    "emoji": "🔗",
+    "score": 1659,
+    "probability": "6.0%"
+  },
+  {
+    "label": "2 Consecutive Numbers (Nearby)",
+    "description": "Contains two non-adjacent substrings that are consecutive integers.",
+    "emoji": "🔗",
+    "score": 1575,
+    "probability": "6.3%"
+  },
+  {
+    "label": "Prime Number",
+    "description": "Divisible only by 1 and itself.",
+    "emoji": "💎",
+    "score": 1274,
+    "probability": "7.8%"
+  },
+  {
+    "label": "Trinity",
+    "description": "Uses exactly three different digits.",
+    "emoji": "⚜️",
+    "score": 1265,
+    "probability": "7.9%"
+  },
+  {
+    "label": "Dozen",
+    "description": "Divisible by 12.",
+    "emoji": "🍩",
+    "score": 1200,
+    "probability": "8.3%"
+  },
+  {
+    "label": "Five Digits",
+    "description": "Has exactly five digits.",
+    "emoji": "🖐️",
+    "score": 1111,
+    "probability": "9.0%"
+  },
+  {
+    "label": "Eleven",
+    "description": "Divisible by 11.",
+    "emoji": "🕚",
+    "score": 1100,
+    "probability": "9.1%"
+  },
+  {
+    "label": "Harshad Number",
+    "description": "Divisible by the sum of its own digits.",
+    "emoji": "🤝",
+    "score": 1048,
+    "probability": "9.5%"
+  },
+  {
+    "label": "Clean",
+    "description": "Ends in a zero.",
+    "emoji": "🧼",
+    "score": 1e3,
+    "probability": "10.0%"
+  },
+  {
+    "label": "Semi-Clean",
+    "description": "Ends in a 5.",
+    "emoji": "🧹",
+    "score": 1e3,
+    "probability": "10.0%"
+  },
+  {
+    "label": "Equilibrium",
+    "description": "The first and last digits are identical.",
+    "emoji": "🧘",
+    "score": 1e3,
+    "probability": "10.0%"
+  },
+  {
+    "label": "Sandwich",
+    "description": "First and last digits match, with at least one different digit between them.",
+    "emoji": "🥪",
+    "score": 1e3,
+    "probability": "10.0%"
+  },
+  {
+    "label": "Hills",
+    "description": "Digits strictly alternate between rising and falling.",
+    "emoji": "🏞️",
+    "score": 733,
+    "probability": "13.6%"
+  },
+  {
+    "label": "Three of a Kind",
+    "description": "Contains three identical digits.",
+    "emoji": "🎰",
+    "score": 724,
+    "probability": "13.8%"
+  },
+  {
+    "label": "Lucky Seven (Divisible)",
+    "description": "Divisible by 7.",
+    "emoji": "🎰",
+    "score": 700,
+    "probability": "14.3%"
+  },
+  {
+    "label": "Heterogeneous",
+    "description": "No repeated digits.",
+    "emoji": "🥗",
+    "score": 593,
+    "probability": "16.9%"
+  },
+  {
+    "label": "Gap One",
+    "description": "The first and last digits differ by exactly 1.",
+    "emoji": "↕️",
+    "score": 529,
+    "probability": "18.9%"
+  },
+  {
+    "label": "Two Pair",
+    "description": "Contains two distinct pairs of matching digits.",
+    "emoji": "👯‍♀️",
+    "score": 447,
+    "probability": "22.4%"
+  },
+  {
+    "label": "Hopscotch",
+    "description": "A digit appears at every other position (2 times).",
+    "emoji": "🦘",
+    "score": 312,
+    "probability": "32.0%"
+  },
+  {
+    "label": "Ghost",
+    "description": "Contains exactly one \"0\".",
+    "emoji": "👻",
+    "score": 309,
+    "probability": "32.4%"
+  },
+  {
+    "label": "Quartet",
+    "description": "Uses exactly four different digits.",
+    "emoji": "🎻",
+    "score": 290,
+    "probability": "34.5%"
+  },
+  {
+    "label": "Hydrogen (1)",
+    "description": "Contains exactly one \"1\".",
+    "emoji": "💧",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Helium (2)",
+    "description": "Contains exactly one \"2\".",
+    "emoji": "🎈",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Carbon (6)",
+    "description": "Contains exactly one \"6\".",
+    "emoji": "✏️",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Oxygen (8)",
+    "description": "Contains exactly one \"8\".",
+    "emoji": "💨",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Lithium (3)",
+    "description": "Contains exactly one \"3\".",
+    "emoji": "🔋",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Beryllium (4)",
+    "description": "Contains exactly one \"4\".",
+    "emoji": "💎",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Boron (5)",
+    "description": "Contains exactly one \"5\".",
+    "emoji": "🧼",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Nitrogen (7)",
+    "description": "Contains exactly one \"7\".",
+    "emoji": "❄️",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Fluorine (9)",
+    "description": "Contains exactly one \"9\".",
+    "emoji": "🦷",
+    "score": 282,
+    "probability": "35.4%"
+  },
+  {
+    "label": "Grounded",
+    "description": "The first digit is smaller than the last.",
+    "emoji": "⚓",
+    "score": 250,
+    "probability": "40.0%"
+  },
+  {
+    "label": "Contiguous Pair",
+    "description": "Contains a contiguous pair of matching digits.",
+    "emoji": "🫂",
+    "score": 249,
+    "probability": "40.2%"
+  },
+  {
+    "label": "Lucky Seven",
+    "description": "Contains the number 7.",
+    "emoji": "7️⃣",
+    "score": 213,
+    "probability": "46.9%"
+  },
+  {
+    "label": "Even",
+    "description": "Divisible by 2.",
+    "emoji": "⚖️",
+    "score": 200,
+    "probability": "50.0%"
+  },
+  {
+    "label": "Odd",
+    "description": "Not divisible by 2.",
+    "emoji": "🦄",
+    "score": 200,
+    "probability": "50.0%"
+  },
+  {
+    "label": "Liftoff",
+    "description": "The first digit is larger than the last.",
+    "emoji": "🚀",
+    "score": 200,
+    "probability": "50.0%"
+  },
+  {
+    "label": "Void",
+    "description": "Contains no zeros.",
+    "emoji": "🕳️",
+    "score": 167,
+    "probability": "59.8%"
+  },
+  {
+    "label": "Neighbors",
+    "description": "Contains two digits that are adjacent in value.",
+    "emoji": "🏘️",
+    "score": 161,
+    "probability": "62.1%"
+  },
+  {
+    "label": "Pair",
+    "description": "Contains a pair of matching digits.",
+    "emoji": "👯",
+    "score": 120,
+    "probability": "83.1%"
+  },
+  {
+    "label": "Six Digits",
+    "description": "Has exactly six digits.",
+    "emoji": "🐝",
+    "score": 111,
+    "probability": "90.0%"
+  }
+]

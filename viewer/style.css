@@ -1,0 +1,13 @@
+html {
+    font-family: Arial, sans-serif;
+}
+
+.item {
+    border: 1px solid #000000;
+    margin: 10px;
+    padding: 10px;
+}
+
+h1, h2 {
+    font-weight: normal;
+}
